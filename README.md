@@ -42,7 +42,4 @@ My long-term goal is to become an AI Engineer capable of designing scalable, rel
 
 </div>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/islam.wahid"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="islam.wahid" /></a></p><br><br>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=datt46999&show_icons=true&theme=dark&text_color=fafafa&locale=en&layout=compact" alt="datt46999" /></p>
